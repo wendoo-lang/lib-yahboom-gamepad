@@ -5,7 +5,7 @@ Yahboom GHBit gamepad driver for the micro:bit (v2): the thumb-stick direction a
 Add this library to a project's dependencies:
 
 ```
-gh:wendoo-lang/lib-yahboom-gamepad@0.2.0
+gh:wendoo-lang/lib-yahboom-gamepad@0.3.2
 ```
 
 Then import from it:
