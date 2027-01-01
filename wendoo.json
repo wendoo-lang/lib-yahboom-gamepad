@@ -1,6 +1,6 @@
 {
   "name": "Yahboom Gamepad",
-  "version": "0.3.7",
+  "version": "0.3.8",
   "identity": "wendoo-lang/lib-yahboom-gamepad",
   "description": "Use the Yahboom gamepad with your micro:bit: read its thumb stick and colored buttons, and drive a robot over radio.",
   "extensions": {
