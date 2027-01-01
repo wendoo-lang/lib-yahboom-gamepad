@@ -32,18 +32,7 @@
   ],
   "targets": {
     "wendoo-lang/trg-microbit-v2": {
-      "packageVersion": "^0.9.11"
-    }
-  },
-  "app": {
-    "@wendoo/microbit-sim": {
-      "brainOrder": [],
-      "simulator": {
-        "order": [
-          "b2e55033-5622-457e-b94c-a7570cbbaf9d"
-        ],
-        "flash": {}
-      }
+      "packageVersion": "^0.9.18"
     }
   }
 }
