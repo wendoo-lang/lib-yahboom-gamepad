@@ -20,7 +20,15 @@
     "icons/stick.svg",
     "icons/button.svg",
     "icons/stick-position.svg",
-    "icons/decoded-stick-position.svg"
+    "icons/decoded-stick-position.svg",
+    "icons/red.svg",
+    "icons/green.svg",
+    "icons/blue.svg",
+    "icons/yellow.svg",
+    "icons/up.svg",
+    "icons/down.svg",
+    "icons/left.svg",
+    "icons/right.svg"
   ],
   "targets": {
     "wendoo-lang/trg-microbit-v2": {
