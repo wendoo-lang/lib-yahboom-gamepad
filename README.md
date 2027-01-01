@@ -1,6 +1,6 @@
 # Yahboom Gamepad
 
-Yahboom GHBit gamepad driver for the micro:bit (v2): the thumb-stick direction and continuous position sensors, the colored-button sensor, the received-packet decoder, and the position-to-packet radio encoding.
+Yahboom GHBit gamepad driver for the micro:bit (v2): the thumb-stick direction and continuous position sensors, the colored-button sensor, the radio stick-position receiver, the received-packet decoder, and the position-to-packet radio encoding.
 
 Add this library to a project's dependencies:
 
